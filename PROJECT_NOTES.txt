@@ -1,0 +1,21 @@
+Project: Basic Browser
+Version: 1.0
+Platform: Android
+Package: com.basicbrowser.app
+Java/Kotlin JVM target: 17
+Folder depth: maximum 3 under app/src/main (package folders are 4 segments due to Android namespace convention).
+
+Created files:
+- settings.gradle.kts
+- build.gradle.kts
+- gradle.properties
+- app/build.gradle.kts
+- app/src/main/AndroidManifest.xml
+- app/src/main/res/values/styles.xml
+- app/src/main/res/xml/file_paths.xml
+- app/src/main/java/com/basicbrowser/app/MainActivity.kt
+- .github/workflows/android.yml
+- README.md
+
+Build validation: source files generated; Gradle assembleDebug was not executed in this environment.
+\nLatest update: Added Save Page menu with HTML, TXT, MHTML archive, and PDF print/save options; added Save Page / Bookmark / Downloads / Tabs toolbar row.\n\nLatest update: Added hourly 3-second random-color light show for browser action buttons, monitored while the app is in the foreground. Changed app/src/main/java/com/basicbrowser/app/MainActivity.kt and README.md.\n
