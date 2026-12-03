@@ -120,7 +120,7 @@ class MainActivity : Activity() {
         val tabMenu = makeButton("Tabs ▾") { showTabMenu(it) }
         tabsBar.addView(tabMenu, LinearLayout.LayoutParams(dp(76), -1))
         address = EditText(this).apply {
-            singleLine = true
+            isSingleLine = true
             textSize = 14f
             hint = "Search or enter address"
             setPadding(dp(10), 0, dp(10), 0)
@@ -524,7 +524,7 @@ class MainActivity : Activity() {
                 }
             }
         }
-        } else if (requestCode == 104 && resultCode == RESULT_OK && data?.data != null) {
+        else if (requestCode == 104 && resultCode == RESULT_OK && data?.data != null) {
             val source = pendingMhtmlFile
             val destination = data.data!!
             runCatching {
